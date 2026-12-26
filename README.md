@@ -21,7 +21,7 @@
 
 ## ⬇️ Download para Windows
 
-### 👉 [**BAIXAR A ÚLTIMA VERSÃO (v1.2.0)**](https://github.com/rumenignascimento/leitor-chat-multistream/releases/latest) 👈
+### 👉 [**BAIXAR ANIKILATV LEITOR DE CHAT (v1.2.0)**](https://github.com/rumenignascimento/leitor-chat-multistream/releases/tag/v1.2.0) 👈
 
 Na página que abrir, desça até **Assets** e escolha **um** dos arquivos:
 
