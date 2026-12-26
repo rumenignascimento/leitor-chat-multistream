@@ -8,7 +8,7 @@
 
 ![Demonstração](assets/demo.gif)
 
-▶️ **Vídeo no YouTube:** _A definir_
+▶️ **Canal oficial no YouTube:** [Leitor Multistream (@LeitorMultistream)](https://www.youtube.com/@LeitorMultistream) *(vídeo tutorial em breve)*
 
 ---
 
