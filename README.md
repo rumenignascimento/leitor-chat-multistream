@@ -32,6 +32,37 @@ Na página que abrir, desça até **Assets** e escolha **um** dos arquivos:
 
 ---
 
+## 🖥️ NOVO — SOBREPOSIÇÃO DE CHAT (v1.0.0) *(Sem Login)*
+
+<p align="center">
+  <img src="assets/logo-sobreposicao.png" alt="SOBREPOSIÇÃO DE CHAT — AnikilaTV" width="160" />
+</p>
+
+<p align="center">
+  <strong>Leia o chat da Twitch e do YouTube Live direto sobre a tela do jogo, sem login, sem OAuth e sem injeção gráfica.</strong>
+</p>
+
+### 👉 [**BAIXAR SOBREPOSIÇÃO DE CHAT (v1.0.0)**](https://github.com/rumenignascimento/leitor-chat-multistream/releases/tag/sobreposicao-v1.0.0) 👈
+
+| Arquivo | Para quem é |
+| :--- | :--- |
+| `AnikilaTV-Sobreposicao-de-Chat-v1.0.0-Instalador.exe` | **Recomendado.** Instalador leve (~2,3 MB) com atalho no Windows. |
+| `AnikilaTV-Sobreposicao-de-Chat-v1.0.0-Portatil-Win64.zip` | Versão portátil sem instalação (extraia e abra `SOBREPOSICAO-DE-CHAT.exe`). |
+
+#### ✨ Destaques da SOBREPOSIÇÃO DE CHAT
+- **Zero login e zero chave de API:** basta digitar o nome do canal ou colar o link da live (`twitch.tv/canal`, `youtube.com/@canal/live`, `watch?v=...`, `youtu.be/...`).
+- **Seguro para Anti-Cheats:** janela nativa Win32 sobre jogos em modo *Janela Sem Bordas (Borderless Windowed)* — sem hooks de DirectX/Vulkan.
+- **Invisível no OBS / Streamlabs:** proteção nativa (`WDA_EXCLUDEFROMCAPTURE`) ligada por padrão para evitar chat duplicado na transmissão.
+- **Twitch + Emotes + YouTube Live:** emotes nativos da Twitch + **7TV, BTTV e FFZ** (globais e do canal), badges locais, Subs/Raids, Super Chats e modo *Aguardar live* no YouTube.
+- **Dois estilos visuais:** **Mensagens Flutuantes** (padrão) e **Caixa Única**, com correção automática de contraste dos nicks, fade-out configurável e preview ao vivo nas Configurações.
+- **Atalhos globais reconfiguráveis:**
+  - `Ctrl + Alt + L` — Travar / Destravar (Modo Jogo click-through ↔ Modo Edição)
+  - `Ctrl + Alt + H` — Mostrar / Ocultar overlay (sem desconectar)
+  - `Ctrl + Alt + O` — Ciclar opacidade rápida (`100% → 60% → 25%`)
+  - `Ctrl + Alt + P` — Alternar entre Slot de Posição 1 e Slot 2
+
+---
+
 ## ✨ O que ele faz
 
 - **4 plataformas ao mesmo tempo:** Twitch, YouTube (lives, estreias, `@canal` ou nome da live), TikTok e Kick lendo em uma única fila.
