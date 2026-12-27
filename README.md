@@ -21,14 +21,14 @@
 
 ## ⬇️ Download para Windows
 
-### 👉 [**BAIXAR ANIKILATV LEITOR DE CHAT (v1.2.0)**](https://github.com/rumenignascimento/leitor-chat-multistream/releases/tag/v1.2.0) 👈
+### 👉 [**BAIXAR ANIKILATV LEITOR DE CHAT (v1.3.0)**](https://github.com/rumenignascimento/leitor-chat-multistream/releases/tag/v1.3.0) 👈
 
 Na página que abrir, desça até **Assets** e escolha **um** dos arquivos:
 
 | Arquivo | Para quem é |
 | :--- | :--- |
-| `AnikilaTV-Leitor-de-Chat-v1.2.0-Instalador.exe` | **Recomendado.** Instala com atalho na Área de Trabalho e no Menu Iniciar. |
-| `AnikilaTV-Leitor-de-Chat-v1.2.0-Portatil-Win64.zip` | Versão portátil, sem instalar (dá para levar num pendrive). |
+| `AnikilaTV-Leitor-de-Chat-v1.3.0-Instalador.exe` | **Recomendado.** Instala com atalho na Área de Trabalho e no Menu Iniciar. |
+| `AnikilaTV-Leitor-de-Chat-v1.3.0-Portatil-Win64.zip` | Versão portátil, sem instalar (dá para levar num pendrive). |
 
 ---
 
@@ -67,7 +67,8 @@ Na página que abrir, desça até **Assets** e escolha **um** dos arquivos:
 
 - **4 plataformas ao mesmo tempo:** Twitch, YouTube (lives, estreias, `@canal` ou nome da live), TikTok e Kick lendo em uma única fila.
 - **Vozes neurais PT-BR:** Francisca, Antonio, Thalita, Brenda e Donato, com controle de volume, velocidade e fallback automático.
-- **Super Chats e presentes primeiro:** Super Chats, Super Stickers do YouTube e presentes do TikTok furam a fila e nunca são descartados.
+- **NOVO na v1.3.0 — Leitura completa de Alertas (Multistream):** lê em voz neural **Super Chats, Super Stickers, Bits (Twitch), Presentes (TikTok), Inscrições/Membros, Gift Subs, Raids/Hosts e Seguidores/Compartilhamentos**, com **aba dedicada `Alertas`**, vinheta sonora (chime) antes da leitura, prefixo falado personalizável e filtros por categoria.
+- **Prioridade inteligente:** alertas furam a fila do chat comum e contam com reserva exclusiva para nunca serem descartados.
 - **Escolha a saída de áudio:** fones, alto-falantes, VB-Cable, VoiceMeeter ou Wave Link, para mandar a voz direto para o OBS.
 - **Filtros:** bloqueie bots (Nightbot, StreamElements, BotRix...), palavras, comandos (`!`) e links.
 - **Atalhos globais:** pause, pule ou limpe a fila com F9 / F10 / F11, mesmo dentro de jogos em tela cheia (sem conflito com anti-cheats).
@@ -79,13 +80,13 @@ Na página que abrir, desça até **Assets** e escolha **um** dos arquivos:
 ## 🚀 Como instalar e abrir
 
 ### Opção A — Instalador (recomendado)
-1. Baixe o arquivo `AnikilaTV-Leitor-de-Chat-v1.2.0-Instalador.exe`.
+1. Baixe o arquivo `AnikilaTV-Leitor-de-Chat-v1.3.0-Instalador.exe`.
 2. Dê dois cliques nele. Se aparecer a tela azul do Windows, veja [Aviso do Windows SmartScreen](#️-aviso-do-windows-smartscreen).
 3. Cole sua chave serial quando pedir, avance e clique em **Concluir**.
 4. Abra pelo atalho **ANIKILATV LEITOR DE CHAT** na Área de Trabalho.
 
 ### Opção B — Versão portátil (.zip)
-1. Baixe o arquivo `AnikilaTV-Leitor-de-Chat-v1.2.0-Portatil-Win64.zip`.
+1. Baixe o arquivo `AnikilaTV-Leitor-de-Chat-v1.3.0-Portatil-Win64.zip`.
 2. Clique com o botão direito nele → **Extrair Tudo...** → **Extrair**.
    > ⚠️ Não abra o programa de dentro do .zip sem extrair: ele não vai funcionar.
 3. Entre na pasta extraída `LeitorChatMultistream` e abra **`LeitorChatMultistream.exe`**.
